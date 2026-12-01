@@ -4,10 +4,14 @@ A Claude Code skill that lets Claude hand tasks to **Gemini 4 Neon / Carbon / Hy
 
 You keep working in Claude Code; say "use neon high to review foo.py" and Claude runs `agy -p` with the chosen model, then reports the result back.
 
+## Skills
+- `neon` — delegate one task to Gemini; Claude stays in charge.
+- `neon-switch` — relay mode: say "switch to neon high" and every message goes to Gemini (one continuous conversation) until "switch back to claude".
+
 ## Install
 1. Install `agy`: https://antigravity.google/cli (Windows: `irm https://antigravity.google/cli/install.ps1 | iex`; macOS/Linux: `curl -fsSL https://antigravity.google/cli/install.sh | bash`).
 2. Run `agy` once and sign in with your Google account. Check with `agy models`.
-3. Copy `skills/neon` into your Claude Code skills folder (`~/.claude/skills/neon`, or `$CLAUDE_CONFIG_DIR/skills/neon`).
+3. Copy `skills/neon` and `skills/neon-switch` into your Claude Code skills folder (`~/.claude/skills/neon`, or `$CLAUDE_CONFIG_DIR/skills/neon`).
 4. Start a new Claude Code session.
 
 ## Use
